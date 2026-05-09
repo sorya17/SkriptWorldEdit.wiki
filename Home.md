@@ -1,0 +1,1 @@
+This wiki will go over the syntax with a few examples. If you find any bugs please [open a issue](https://github.com/sorya17/SkriptWorldEdit/issues)!
