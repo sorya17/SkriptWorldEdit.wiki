@@ -61,3 +61,6 @@ Simply sets the biome in the region, alike the `//setbiome` command.
 # [:lazily] set [the] region biome of %worldeditregions% to %biome%
 set region biome of {_region} to cherry grove
 ~~~
+
+### Save Region
+You can save a region as a structure or schematic. Read [here](https://github.com/sorya17/SkriptWorldEdit/wiki/Schematics#creating-schematics) to see how.
