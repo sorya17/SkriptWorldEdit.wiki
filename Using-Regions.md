@@ -36,6 +36,25 @@ set walls of {_region} to pattern "#simplex[5][dirt,coarse_dirt,rooted_dirt]"
 set faces of {_region} to white_concrete with mask of air
 ~~~
 
+### Copy Region
+Simple way to copy the area inside the region to another location instantly, just like the `//copy` and `//paste` command.
+~~~py
+# [:lazily] copy [the] region %worldeditregions% to %locations%
+copy {_region} to location(187,67,420):
+    # whether to copy entites (false by default)
+    copy entities: true
+    # whether to copy biomes (false by default)
+    copy biomes: false
+    # a optional mask of blocks to ignore while copying
+    mask: {_mask}
+    # optional rotation across the y-axis at which the build is copied
+    rotation: 90
+    # optional vector at which the copy should be scaled
+    scale: vector(2,2,2)
+    # optional vector at which the placement should be offset by
+    offset: vector(0,5,0)
+~~~
+
 ### Regenerate
 This will regenerate the region. Be aware that this can be quite hard on the server performance and take some time, since it's generating chunks from scratch. Optionally you can choose the seed, else it will use the world's seed.
 ~~~py 
