@@ -58,20 +58,17 @@ copy the region {_region} to location(187,67,420):
 ~~~
 
 ### Regenerate
-This will regenerate the region just like the `//regen` command. Be aware that this can be quite hard on the server performance and take some time, since it's generating chunks.
+This will regenerate the region just like the `//regen` command. Be aware that this can take some time, since it's generating chunks.
 ~~~py 
-# [lazily] regenerate [region] %worldeditregions%
 regenerate {_region}:
-    # (optional) seed to use. Uses the world's seed by default
+    # (optional) the seed to use. Uses the world's seed by default
     seed: 5146159088207717555
     # (optional) which biome should be generated
     biome: savanna
-    # (optional) whether biomes should be included. true by default
+    # (optional) whether biomes should be included. false by default
     include biomes: true
-    # (optional) a mask of blocks to only affect in the region
+    # (optional) a mask to restrict which blocks in the region are affected
     mask: {_mask}
-    # (optional) a mask of blocks to only generate
-    source mask: (inverse mask of diorite)
 ~~~
 
 ### Make hollow
